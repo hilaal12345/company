@@ -1,0 +1,669 @@
+*{margin: 0px;
+
+}
+header{
+          display: flex;
+          justify-content: space-between;
+          
+         
+          margin: 10px 50px;
+
+}
+header i{
+          font-size: 20px;
+          margin-top: 20px;
+}
+header h1{
+          color: greenyellow;
+          margin-top: 15px;
+
+}
+span{
+          font-size: 15px;
+          color: black;
+}
+.section1{
+          display: flex;
+          gap: 10px;
+          padding: 10px 100px;
+          margin-top: 20px;
+          
+}
+
+.right{
+           
+          
+        
+
+}
+.right img{
+          width: 600px;
+          height: 600px;
+}
+.left{
+           width: 600px;
+          height: 560px;
+           margin: 40px 10px 10px;
+          
+         
+}
+.left h1{
+          font-size: 70px;
+       
+         
+}
+.left p{
+          margin-top: 20px;
+}
+
+.left button{
+          margin-top: 20px;
+          background-color: greenyellow;
+          padding: 7px;
+          border: none;
+          border-radius: 20px;
+          color: black;
+          width: 150px;
+}
+
+
+.section2{
+          display: flex;
+          gap: 1px;
+}
+.box1{
+         
+          background-color:greenyellow;
+          width: 250px;
+          height: 120px;
+          padding: 40px;
+
+}
+.box1 h1{
+          color: aliceblue ;
+}
+
+.box1 p{
+          margin-top: 20px;
+}
+
+.section3{
+          margin-top: 20px;
+          text-align: center;
+          padding: 20px 300px;
+}
+
+.section3 i{
+          font-size: 50px;
+          margin-top: 30px;
+          color: greenyellow;
+}
+.section3 h1{
+          margin-top: 30px;
+}
+.section3 p{
+          margin-top: 10px;
+}
+.section3 button{
+          margin-top: 30px;
+          padding: 5px;
+          background-color: aliceblue;
+          width: 120px;
+          border: 1px solid black;
+}
+.section4 {
+          display: flex;
+          gap: 1px;
+          
+}
+.section4 img{
+          width: 600px;
+          height: 500px;
+}
+.About{
+          
+          
+          background-color: greenyellow;
+          padding: 50px 150px;
+          width: 500px;
+          height: 400px;
+
+}
+.About h1{
+           
+            color: white;
+
+}
+.About p{
+            margin-top: 20px;
+
+}
+.About button{
+          margin-top: 30px;
+          background-color: white;
+          color: black;
+          font-weight: bold;
+          padding: 15px;
+          width: 120px;
+          border: none;
+          border-radius: 10px;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+          align-items: center;
+
+
+}
+
+.section5{
+          text-align: center;
+          margin-top: 60px;
+}
+
+.section5 p{
+          margin-top: 20px;
+}
+
+.sec5_part1{
+          margin-top: 60px;
+          display: flex;
+          justify-content: center;
+          gap: 80px;
+          padding: 20px 100px;
+
+          
+
+}
+
+.p1 i{ 
+          border: none;
+          border-radius: 50%;
+          background-color: greenyellow; 
+          padding: 30px;
+          font-size: 30px;
+          color: white;
+          
+
+}
+
+.p1 h3 {
+          margin-top: 20px;
+
+
+}
+
+.p1 p{
+          margin-top: 20px;
+          color: grey;
+          
+
+}
+
+.btn button{
+          margin: 30px;
+          background-color: white;
+          width: 150px;
+          border: 2px solid greenyellow;
+          padding: 10px;
+
+
+}
+
+.section6{
+          display: flex;
+          gap: 0px;
+}
+
+.section6 img{
+          width: 600px;
+          height: 500px;
+}
+.sec6-left{
+          
+          
+          background-color:rgba(240, 240, 240,9);
+          padding: 50px 150px;
+          width: 400px;
+          height: 400px;
+
+}
+.sec6-left h1{
+           
+            
+            font-size: 30px;
+           font-weight: bold;
+
+
+}
+.sec6-left h4{
+          margin-top: 20px;
+
+}
+.sec6-left p{
+            margin-top: 20px;
+            color: gray;
+
+}
+.sec6-left button{
+          margin-top: 30px;
+          background-color: greenyellow;
+          color:white;
+          font-weight: bold;
+          padding: 15px;
+          width: 120px;
+          border: none;
+          border-radius: 10px;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+          align-items: center;
+
+
+}
+
+.section7{
+          background-color: greenyellow;
+          height: 100px;
+          padding: 40px 100px;
+}
+.section7 h1{
+          margin-top: 20px;
+          color: white;
+
+}
+
+
+.sec7_p1{
+          display: flex;
+          justify-content: space-between;
+
+}
+.sec7_p1 p{
+          margin-top: 20px;
+
+}
+.sec7_p1 button{
+          background-color: white;
+          width: 150px;
+          border-radius: 20px;
+          border: none;
+          color: greenyellow;
+          padding: 10px;
+          font-weight: bold;
+
+
+}
+
+.section8{
+          text-align: center;
+          margin-top: 40px;
+
+}
+.section8 h1{
+          margin-top: 20px;
+
+}
+.section8 p{
+          margin-top: 20px;
+
+}
+.section8 button{
+          margin-top: 10px;
+          background-color: greenyellow;
+          padding: 10px;
+          border: none;
+          width: 150px;
+          
+}
+
+.images{
+
+          margin-top: 40px;
+           display:flex ; 
+          /* gap: 10px; 
+          */
+         /* margin-left: 120px; */
+          /* position: absolute; */
+          /* display: grid;
+          grid-template-columns: 400px 200px 400px; */
+          justify-content: center;
+          gap: 20px;
+
+
+}         
+
+.img1 img{
+         
+          width: 400px;
+          height: 300px;
+}
+.img2 img{
+          width: 300px;
+          height: 200px;
+          border-radius: 20px;
+          border: greenyellow 2px solid;
+          margin-top: 250px;
+}
+.img3 img{
+          /* width: 300px;
+          height: 200px;
+          position: relative;
+          right: 700px;
+          top: 10px; */
+          width: 400px;
+          height: 300px;
+          
+}
+
+.section9{
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-top: 100px;
+
+
+}
+.part1 h1{
+          color:greenyellow;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+           font-size: 20px;
+
+
+}
+.part1 h1{
+ 
+}
+
+.part1 ul{
+  list-style: none;
+  
+}
+
+
+.part1 li{
+  margin-top: 7px;
+  
+}
+.part2 h1{
+          color:greenyellow;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+           font-size: 20px;
+
+
+}
+.part2 h1{
+ 
+}
+
+.part2 ul{
+  list-style: none;
+  
+}
+
+
+.part2 li{
+  margin-top: 7px;
+  
+}
+.part4{
+
+}
+.part4 h1{
+  color: greenyellow;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+           font-size: 20px;
+}
+.prt4_1{
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.prt4_1 i{
+  padding: 4px;
+  background-color: greenyellow;
+  color: aliceblue;
+  
+
+}
+
+footer{
+          margin-top: 100px;
+          background-color: greenyellow;
+          text-align: center;
+          color: black;
+          padding: 20px;
+}
+
+
+
+@media screen and (max-width: 600px){
+
+
+  .section1{
+    flex-direction: column;
+         
+/*          
+          padding: 10px 100px; */
+          /* margin-top: 20px; */
+          
+}
+    .right img{
+
+          width: 350px;
+          height: 300px;
+         
+          margin-top: -220px;
+          margin-left: -80px;
+         
+}
+.left{
+            width: 300px;
+      
+           margin-left: -60px;
+         
+
+
+          
+         
+}
+.left h1{
+          font-size: 50px;
+       
+         
+}
+
+.section2{
+          flex-direction: column;
+          
+          align-items: center;
+         
+         
+}
+.box1{
+         
+          background-color:greenyellow;
+          width: 250px;
+          height: 120px;
+          padding: 40px;
+           border-radius: 10px;
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.4) ;
+          margin-top: 10px;
+
+
+}
+
+
+.section3{
+          margin-top: 20px;
+          text-align: center;
+          padding: 20px 20px;
+}
+
+.section3 i{
+          font-size: 50px;
+          margin-top: 30px;
+          color: greenyellow;
+}
+
+.section4 {
+          margin-top: 20px;
+          flex-direction: column;
+          gap: 1px;
+          
+}
+.section4 img{
+          width: 400px;
+          height: 500px;
+}
+.About{
+          
+          
+          background-color: greenyellow;
+          padding: 50px 80px;
+          width: 230px;
+          height: 700px;
+
+}
+
+
+.section5{
+          text-align: center;
+          margin-top: 60px;
+}
+
+.section5 p{
+          margin-top: 20px;
+}
+
+.sec5_part1{
+          margin-top: 60px;
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+          /* padding: 20px 70px; */
+
+          
+
+}
+
+.p1 i{ 
+          border: none;
+          border-radius: 50%;
+          background-color: greenyellow; 
+          padding: 10px;
+          font-size: 20px;
+          color: white;
+          
+
+}
+
+
+
+.section6{
+          flex-direction: column;
+          
+}
+
+.section6 img{
+          width: 390px;
+          height: 500px;
+}
+.sec6-left{
+          
+          
+          background-color:rgba(240, 240, 240,9);
+          padding: 30px 50px;
+          width: 290px;
+          height: 370px;
+
+}
+.sec6-left h1{
+           
+            
+            font-size: 30px;
+           font-weight: bold;
+
+
+}
+
+
+.section7{
+          background-color: greenyellow;
+          height: 200px;
+          padding: 20px 30px;
+}
+.section7 h1{
+          margin-top: 20px;
+          color: white;
+
+}
+
+
+.sec7_p1{
+          flex-direction: column;
+        
+
+}
+
+.sec7_p1 button{
+          margin-top: 20px;
+
+
+}
+
+.section8{
+          text-align: center;
+          margin-top: 40px;
+
+}
+.section8 h1{
+          margin-top: 20px;
+
+}
+.section8 p{
+          margin-top: 20px;
+
+}
+.section8 button{
+          margin-top: 10px;
+          background-color: greenyellow;
+          padding: 10px;
+          border: none;
+          width: 150px;
+          
+}
+       
+
+.img1 img{
+         
+          width: 300px;
+          height: 200px;
+}
+.img2 img{
+          width: 300px;
+          height: 300px;
+          border-radius: 20px;
+          border: greenyellow 4px solid;
+          margin-top: 250px;
+}
+.img3 img{
+          
+          width: 300px;
+          height: 200px;
+          
+}
+
+.section9{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 100px;
+
+
+}
+
+.part1 ul{
+  display: none;
+  
+}
+
+
+
+}
